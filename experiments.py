@@ -30,7 +30,7 @@ def run_temperature_experiment():
                     contents=question,
                     config=types.GenerateContentConfig(
                         temperature=temp,
-                        max_output_tokens=100,
+                        max_output_tokens=200,
                     ),
                 )
                 print(f"ცდა {run}: {response.text.strip()}")
